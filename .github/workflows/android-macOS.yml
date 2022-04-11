@@ -16,7 +16,7 @@ jobs:
     - run: make init
     - run: make demo
     - run: make build
-    - uses: actions/upload-artifact@v2
+    - uses: actions/upload-artifact@v3
       with:
         name: heapsapp-debug.apk
         path: heaps-android-app/heapsapp/build/outputs/apk/debug/heapsapp-debug.apk
